@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>CAPTCHA em Python</title>
+</head>
+<body>
+    <h2>Digite o CAPTCHA</h2>
+
+    <form method="POST">
+        <img src="{{ url_for('captcha') }}" alt="captcha"><br><br>
+        <input type="text" name="captcha" required>
+        <button type="submit">Verificar</button>
+    </form>
+
+    <p>{{ mensagem }}</p>
+</body>
+</html>
